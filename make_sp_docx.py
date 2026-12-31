@@ -67,7 +67,7 @@ p = doc.add_paragraph()
 r = p.add_run("Post Captions & Hashtags"); r.bold = True; r.font.size = Pt(26); r.font.color.rgb = TEAL
 p.paragraph_format.space_after = Pt(4)
 para("28 posts: 20 signature posts plus 8 Did You Know fact posts", 13, False, GOLD, after=10)
-para("October through December 2026 content plan for the Spruce Pro pages", 10.5, False, BODY, after=10)
+para("January through March 2027 content plan for the Spruce Pro pages", 10.5, False, BODY, after=10)
 
 h2("How to use this pack", before=0)
 para("Every post here is already designed and exported in both sizes, square for the feed and vertical "
@@ -88,9 +88,9 @@ para("In posting order for the season. The lime rows on the calendar are the Did
      10, False, GRAY, after=10)
 
 posts = [
-("SP_01","Residential","Fall Refresh, Before the Holidays",
-"Fall is the reset button. One visit clears the summer film off your siding, driveway and walkways so the house walks into the holidays looking its best. Fall slots fill first, so claim yours early.",
-"#SprucePro #ExteriorCleaning #FallRefresh #PressureWashing #HouseWashing #CurbAppeal #HomeMaintenance #GreenvilleSC #UpstateSC #BookEarly"),
+("SP_01","Residential","New Year, Fresh Start Outside",
+"New year, same house, except the outside took another beating. Winter rain leaves the siding streaked, the driveway dark and the gutters heavy. Start the year with the reset and the whole place reads newer by February.",
+"#SprucePro #ExteriorCleaning #NewYearReset #PressureWashing #HouseWashing #CurbAppeal #HomeMaintenance #GreenvilleSC #UpstateSC #BookEarly"),
 ("SP_21","Residential","Did You Know: The 500 Gallon Roof",
 "One inch of rain sheds about 500 gallons of water off an average roof. Clean gutters move it away from your foundation. Clogged ones dump it exactly where it does the most damage.",
 "#SprucePro #DidYouKnow #GutterCleaning #HomeTips #FoundationCare #HomeMaintenance #GreenvilleSC #UpstateSC #FallHomeCare #ProtectYourHome"),
@@ -127,9 +127,9 @@ posts = [
 ("SP_08","Residential","Maria's Five Star Review",
 "Five stars from Maria, who watched Jacob and Christian work through a full window job and wrote about it on Facebook. Real crews, real reviews, real neighbors. Thank you for having us back any time.",
 "#SprucePro #FiveStars #CustomerReview #FacebookReview #WindowCleaning #RealReviews #ThankYou #GreenvilleSC #UpstateSC #TeamSpruce"),
-("SP_11","Residential","Get Guest Ready Before They Arrive",
-"The guests are coming and the driveway knows it. One visit handles the wash, the windows and the gutters before the first casserole lands. Be the house everyone compliments on the way in.",
-"#SprucePro #HolidayPrep #GuestReady #PressureWashing #WindowCleaning #GutterCleaning #GreenvilleSC #UpstateSC #HostingSeason #BookEarly"),
+("SP_11","Residential","Get Ready for the Spring Crowd",
+"Easter lunch, spring birthdays, the in laws visiting. The outside of the house gets one chance at a first impression. One visit handles the wash, the windows and the entry walkway before the first guest arrives.",
+"#SprucePro #SpringPrep #GuestReady #EasterReady #PressureWashing #WindowCleaning #GreenvilleSC #UpstateSC #HostingSeason #BookEarly"),
 ("SP_26","Residential","Did You Know: How Gutter Guards Think",
 "It looks like magic but it is fluid dynamics. Water clings to the curved nose of the guard and follows it into the gutter while the leaves ride over the top and away. The leaf never touches the water it loses to.",
 "#SprucePro #DidYouKnow #GutterGuards #HowItWorks #FluidDynamics #HomeTips #SmartHome #GreenvilleSC #UpstateSC #ScienceOfClean"),
@@ -145,18 +145,18 @@ posts = [
 ("SP_12","Commercial","Commercial Exteriors, Handled",
 "Storefronts, campuses, parking decks and fleets. We work early hours, we work around your schedule, and we leave the glass and concrete looking brand new. Property managers, one call covers the whole property.",
 "#SprucePro #CommercialCleaning #PropertyManagers #StorefrontClean #ParkingDeck #FleetWashing #GreenvilleSC #UpstateSC #FacilityCare #OneCall"),
-("SP_18","Residential","November Slots Open Now",
-"The November calendar is open and the good slots go first. If you want the wash, the windows or the gutters done before the holidays hit full speed, this is the week to claim it. Two minutes to book, that is the whole job on your end.",
-"#SprucePro #BookingNow #NovemberSlots #FallCleaning #PressureWashing #WindowCleaning #GutterCleaning #GreenvilleSC #UpstateSC #BookEarly"),
+("SP_18","Residential","Spring Slots Open Now",
+"The spring calendar is open and the good slots go first. If you want the wash, the windows or the gutters done before pollen season hits full speed, this is the week to claim it. Two minutes to book, that is the whole job on your end.",
+"#SprucePro #BookingNow #SpringSlots #PollenSeason #PressureWashing #WindowCleaning #GutterCleaning #GreenvilleSC #UpstateSC #BookEarly"),
 ("SP_14","Residential","Greenville's Exterior Cleaning Pros",
 "Born and raised right here. We wash the homes we grew up riding past, and our name is on every one of them. Local crew, local address, local reputation, and we plan to keep all three spotless.",
 "#SprucePro #GreenvilleSC #LocallyOwned #UpstateSC #CommunityProud #ExteriorCleaning #ShopLocal #HomeTown #PressureWashing #OurNeighborhood"),
 ("SP_16","Residential","Streaks Happen. We Fix Them.",
 "Streaky windows happen to everyone, especially after rain drags dirt through the tracks. Our rescue pass clears the glass, the sills and the screens, and the view comes back like someone changed the channel.",
 "#SprucePro #WindowRescue #StreakFree #RainSeason #WindowCleaning #SillsAndTracks #ViewRevival #GreenvilleSC #UpstateSC #WeFixThat"),
-("SP_15","Residential","Why Late Fall Is Washing Season",
-"Cooler air, lower pollen, softer sun. Late fall is the kindest window of the year for a full exterior wash, and everything stays clean longer going into winter. Beat the freeze and book the reset now.",
-"#SprucePro #ProTip #WashingSeason #LateFall #HouseWashing #HomeMaintenance #BeatTheFreeze #GreenvilleSC #UpstateSC #BookEarly"),
+("SP_15","Residential","Why Late Winter Is Washing Season",
+"Cooler air, low pollen, softer sun. Late winter is the kindest window of the year for a full exterior wash, and everything stays clean longer. Book the reset now and the yellow dust of April lands on a clean house.",
+"#SprucePro #ProTip #WashingSeason #LateWinter #HouseWashing #HomeMaintenance #BeatThePollen #GreenvilleSC #UpstateSC #BookEarly"),
 ("SP_28","Commercial","Did You Know: Graffiti Fights Back If You Wait",
 "Speed matters with graffiti. Fresh paint lifts in one visit, cured paint can take a second pass and sometimes leaves a shadow. Call the day it happens and we will make the wall forget it ever happened, with before photos for your insurer.",
 "#SprucePro #DidYouKnow #GraffitiRemoval #CommercialProperty #FastResponse #AntiGraffiti #PropertyManagers #GreenvilleSC #UpstateSC #Documented"),
@@ -166,13 +166,18 @@ posts = [
 ("SP_24","Residential","Did You Know: Our Drone Cleans Five Stories Up",
 "Our drone rig clears gutters and rooflines up to five stories with nobody on a ladder and nobody on your roof. You get video inspection footage with the quote, so you see exactly what we see.",
 "#SprucePro #DidYouKnow #DroneCleaning #NoLadders #FiveStories #VideoInspection #InnovationUpstate #GreenvilleSC #UpstateSC #FutureOfClean"),
-("SP_20","Residential","Your Fall Exterior Checklist",
-"Your fall exterior checklist in one post. Gutters cleared before the storms, house washed before the guests, windows done while the sun still cooperates, concrete sealed before the freeze. Screenshot it and check it off, or hand it to us whole.",
-"#SprucePro #FallChecklist #HomeMaintenance #GutterCleaning #HouseWashing #WindowCleaning #ConcreteSealing #GreenvilleSC #UpstateSC #ScreenshotThis"),
+("SP_20","Residential","Your Spring Exterior Checklist",
+"Your spring exterior checklist in one post. Gutters cleared before the storms, house washed before the pollen, windows done while the sun cooperates, concrete sealed before the cookouts. Screenshot it and check it off, or hand it to us whole.",
+"#SprucePro #SpringChecklist #HomeMaintenance #GutterCleaning #HouseWashing #WindowCleaning #ConcreteSealing #GreenvilleSC #UpstateSC #ScreenshotThis"),
 ("SP_17","Residential","Let's Get Your Home Spruced Up",
-"That is the season wrapped. If one of these posts described your house a little too well, the fix is one call. Free quotes, fast scheduling, and a crew that treats your place like the neighborhood is watching, because it is.",
+"That is the winter to spring run wrapped. If one of these posts described your house a little too well, the fix is one call. Free quotes, fast scheduling, and a crew that treats your place like the neighborhood is watching, because it is.",
 "#SprucePro #FreeQuote #BookNow #SpruceProSeason #ExteriorCleaning #PressureWashing #WindowCleaning #GutterCleaning #GreenvilleSC #UpstateSC"),
 ]
+
+ORDER = ["SP_01","SP_21","SP_03","SP_07","SP_22","SP_04","SP_09","SP_26","SP_10","SP_19","SP_25",
+         "SP_13","SP_18","SP_24","SP_12","SP_06","SP_27","SP_02","SP_16","SP_23","SP_14","SP_15",
+         "SP_28","SP_08","SP_05","SP_20","SP_11","SP_17"]
+posts = sorted(posts, key=lambda p: ORDER.index(p[0]))
 
 for pid, typ, name, cap, tags in posts:
     t = doc.add_table(rows=1, cols=2); t.autofit=False
@@ -198,39 +203,39 @@ for pid, typ, name, cap, tags in posts:
 # ---------------------------------------------------------------- calendar
 doc.add_page_break()
 h2("The calendar", before=0)
-para("Three posts a week, Mondays, Wednesdays and Fridays, October 5 through December 7. The Did You "
-     "Know posts (lime rows) are spread between the signature posts so the page never goes quiet and "
-     "never goes repetitive.", 10, False, GRAY, after=8)
+para("Three posts a week, Mondays, Wednesdays and Fridays, January 11 through March 17, 2027. Two "
+     "signature posts and one Did You Know post every week for the first eight weeks, then the last "
+     "two weeks close out with two signature posts each. Every post appears exactly once.", 10, False, GRAY, after=8)
 
 sched = [
- ("SP_01","Mon Oct 5","Residential","Fall refresh season opener"),
- ("SP_21","Wed Oct 7","Did You Know","The 500 gallon roof"),
- ("SP_02","Fri Oct 9","Residential","Pressure washing transformation"),
- ("SP_03","Mon Oct 12","Residential","The Spruce difference, before and after"),
- ("SP_07","Wed Oct 14","Residential","Clean gutters before the storms"),
- ("SP_22","Fri Oct 16","Did You Know","Roof streaks are living algae"),
- ("SP_04","Mon Oct 19","Residential","Serving the Upstate since 2006"),
- ("SP_06","Wed Oct 21","Residential","Streak free windows"),
- ("SP_23","Fri Oct 23","Did You Know","Sprinklers etch glass"),
- ("SP_09","Mon Oct 26","Residential","The SoftWash science post"),
- ("SP_10","Wed Oct 28","Residential","Gutter guards, never scoop again"),
- ("SP_25","Fri Oct 30","Did You Know","The green side of the house"),
- ("SP_08","Mon Nov 2","Residential","Maria's five star review"),
- ("SP_11","Wed Nov 4","Residential","Guest ready before the holidays"),
- ("SP_26","Fri Nov 6","Did You Know","How gutter guards think"),
- ("SP_13","Mon Nov 9","Residential","Roof cleaning without damage"),
- ("SP_05","Wed Nov 11","Residential","Poll: driveway or house first"),
- ("SP_27","Fri Nov 13","Did You Know","Concrete drinks, pores and stains"),
- ("SP_12","Mon Nov 16","Commercial","Commercial exteriors, handled"),
- ("SP_18","Wed Nov 18","Residential","November slots open now"),
- ("SP_14","Fri Nov 20","Residential","Greenville's own crew"),
- ("SP_16","Mon Nov 23","Residential","Streaks happen, we fix them"),
- ("SP_15","Wed Nov 25","Residential","Why late fall is washing season"),
- ("SP_28","Fri Nov 27","Did You Know","Graffiti: speed matters (commercial)"),
- ("SP_19","Mon Nov 30","Residential","Licensed and insured since 2006"),
- ("SP_24","Wed Dec 2","Did You Know","Drone cleans five stories up"),
- ("SP_20","Fri Dec 4","Residential","The fall exterior checklist"),
- ("SP_17","Mon Dec 7","Residential","Season close, free quotes"),
+ ("SP_01","Mon Jan 11","Residential","New year reset for the whole exterior"),
+ ("SP_21","Wed Jan 13","Did You Know","The 500 gallon roof"),
+ ("SP_03","Fri Jan 15","Residential","Winter grime, before and after"),
+ ("SP_07","Mon Jan 18","Residential","Gutters checked before the winter storms"),
+ ("SP_22","Wed Jan 20","Did You Know","Roof streaks are living algae"),
+ ("SP_04","Fri Jan 22","Residential","Plan the year with a pro since 2006"),
+ ("SP_09","Mon Jan 25","Residential","The SoftWash science post"),
+ ("SP_26","Wed Jan 27","Did You Know","How gutter guards think"),
+ ("SP_10","Fri Jan 29","Residential","Guards on before spring storms"),
+ ("SP_19","Mon Feb 1","Residential","Licensed and insured for the new year"),
+ ("SP_25","Wed Feb 3","Did You Know","The green side of the house"),
+ ("SP_13","Fri Feb 5","Residential","Roof cleaning without damage"),
+ ("SP_18","Mon Feb 8","Residential","Spring slots open now"),
+ ("SP_24","Wed Feb 10","Did You Know","Drone cleans five stories up"),
+ ("SP_12","Fri Feb 12","Commercial","Q1 budgets for property managers"),
+ ("SP_06","Mon Feb 15","Residential","Streak free windows"),
+ ("SP_27","Wed Feb 17","Did You Know","Concrete drinks, pores and stains"),
+ ("SP_02","Fri Feb 19","Residential","Pressure washing transformation"),
+ ("SP_16","Mon Feb 22","Residential","Streaks happen, we fix them"),
+ ("SP_23","Wed Feb 24","Did You Know","Sprinklers etch glass, check the heads"),
+ ("SP_14","Fri Feb 26","Residential","Greenville's own crew"),
+ ("SP_15","Mon Mar 1","Residential","Why late winter is washing season"),
+ ("SP_28","Wed Mar 3","Did You Know","Graffiti: speed matters (commercial)"),
+ ("SP_08","Fri Mar 5","Residential","Maria's five star review"),
+ ("SP_05","Mon Mar 8","Residential","Poll: driveway or house first"),
+ ("SP_20","Wed Mar 10","Residential","The spring exterior checklist"),
+ ("SP_11","Mon Mar 15","Residential","Ready for the spring visitors"),
+ ("SP_17","Wed Mar 17","Residential","Season close, spring booking"),
 ]
 tbl = doc.add_table(rows=1, cols=4); tbl.autofit = False
 set_grid(tbl, (2.35, 1.0, 0.95, 2.8))
@@ -267,7 +272,7 @@ notes = [
  "Post the story version the same day as the feed post. Stories are where the polls and question stickers live, so SP_05 works twice as hard that way.",
  "The Did You Know posts are your ads. When one earns shares or saves, put a small boost behind it within 48 hours while the algorithm is warm.",
  "The commercial posts (SP_12 and SP_28) are conversation starters for property managers. A storefront comment is a lead, reply fast and offer a walkthrough.",
- "SP_17 closes the season on December 7. Right after it, pivot the page to January booking messages, the lights come down and the wash season starts again.",
+ "SP_17 closes the calendar on March 17. Right after it, pivot the page to summer: UV damage, storm debris and pool deck season. The next Did You Know batch carries that message.",
  "Keep the voice consistent: local, confident, never salesy. If a caption sounds like a flyer, rewrite it like you are telling a neighbor.",
 ]
 for i,tip in enumerate(notes,1):
