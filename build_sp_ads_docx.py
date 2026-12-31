@@ -1,4 +1,4 @@
-"""SP LSAs + Google Business Profile ad sets (Nov 2026) — branded docx, one ad
+"""SP LSAs + Google Business Profile ad sets (Jan 2027) — branded docx, one ad
 per page, logo header, with programmatic character-limit verification."""
 import re
 from docx import Document
@@ -15,27 +15,27 @@ CONTACT = "Spruce Pro  ·  (864) 483-4300  ·  sprucepro.com  ·  @spruce_pro"
 
 # ------------------------------------------------------------------ COPY
 LSA = [
- dict(theme="FALL RESET", window="Run Nov 3 - Nov 30",
-  desc=("Local, licensed and insured crew washing houses, driveways and gutters across Greenville "
-        "since 2006. Free quotes, fast scheduling, and a team that answers the phone. Book the fall "
-        "reset before the first freeze."),
+ dict(theme="NEW YEAR RESET", window="Run Jan 4 - Feb 28",
+  desc=("Winter rain finds every weak spot: streaked siding, a dark driveway, gutters holding a "
+        "season of mess. Local, licensed and insured crew washing houses, driveways and gutters "
+        "across Greenville since 2006. Free quotes, fast scheduling. Book the new year reset."),
   services=["House washing (soft wash)", "Driveway & concrete cleaning", "Gutter cleaning (full flush)"],
   queries="house washing near me · pressure washing greenville sc · driveway cleaning",
-  note="Your baseline LSA. Broad exterior-cleaning intent, priced to carry the season."),
- dict(theme="GUTTER SEASON", window="Run Nov 3 - Dec 15 (leaf fall)",
+  note="Your baseline LSA for the new year push, priced to carry the quarter."),
+ dict(theme="GUTTER SEASON", window="Run Jan 4 - Feb 28 (winter storm season)",
   desc=("Gutter cleaning done right: troughs cleared, downspouts flushed, debris hauled away. "
         "Gutter guards installed too, with a clog free guarantee. Licensed and insured, serving "
         "Greenville since 2006."),
   services=["Gutter cleaning (clean + flush)", "Downspout check", "Gutter guard install"],
   queries="gutter cleaning near me · gutter cleaning greenville · gutter guards cost",
-  note="Highest winter-urgency lead type. Clogs become claims in December."),
- dict(theme="GUEST-READY HOLIDAYS", window="Run Nov 17 - Dec 20",
-  desc=("Get guest ready before the holidays: house washing, window cleaning, driveways and "
-        "gutters. One crew handles the whole exterior. Locally owned since 2006, free quotes "
-        "within 24 hours."),
+  note="Highest winter-urgency lead type. Clogs become claims in storm season."),
+ dict(theme="SPRING GUESTS", window="Run Mar 8 - Apr 4 (Easter run-up)",
+  desc=("Easter lunch, spring birthdays, the in laws visiting. Get the outside ready first: "
+        "house washing, window cleaning, driveways and gutters by one crew. Locally owned since "
+        "2006, free quotes within 24 hours."),
   services=["House wash + windows bundle", "Window cleaning (sills & tracks)", "Concrete & entry walkways"],
-  queries="window cleaning near me · holiday cleaning services · pressure washing before holidays",
-  note="Premium-angle variant for the hosting crowd; pairs with SP_11 social post."),
+  queries="window cleaning near me · spring cleaning services · pressure washing before easter",
+  note="Premium-angle variant for the hosting crowd; pairs with SP_11 social post (Mar 15)."),
  dict(theme="NO-LADDER / TWO STORY+", window="Run year-round, weight to spring",
   desc=("Pressure washing and window cleaning for homes up to five stories: by ladder, by pole, "
         "or by drone where it is safer. No ladders leaning on your home. Licensed and insured, "
@@ -46,30 +46,32 @@ LSA = [
 ]
 
 GMB = [
- dict(theme="NOVEMBER SLOTS OPEN", post_btn="Call now",
-  post=("Fall slots are filling fast. House washing, gutters and windows, done by one crew with "
-        "one invoice, before the holidays take over. Free quotes within 24 hours, licensed and "
-        "insured, serving the Upstate since 2006. Call or message and we will hold your slot."),
+ dict(theme="SPRING SLOTS OPEN", post_btn="Call now",
+  post=("Spring slots are filling fast. House washing, gutters and windows, done by one crew "
+        "with one invoice, before pollen season takes over. Free quotes within 24 hours, "
+        "licensed and insured, serving the Upstate since 2006. Call or message and we will hold "
+        "your slot."),
   heads=["Greenville Exterior Cleaning", "Free Quotes, Fast Scheduling", "Licensed & Insured Crews"],
   descs=["House washing, gutters and windows in Greenville. Free quotes within 24 hours.",
-         "Licensed and insured since 2006. Fall slots open now. Call or book online today."],
-  utm="utm_source=google&utm_medium=cpc&utm_campaign=sp_gmb_nov26&utm_content=slots"),
+         "Licensed and insured since 2006. Spring slots open now. Call or book online today."],
+  utm="utm_source=google&utm_medium=cpc&utm_campaign=sp_gmb_jan27&utm_content=slots"),
  dict(theme="GUTTER CLEANING SPECIAL", post_btn="Get quote",
-  post=("The leaves are down and the gutters are full. We clear the trough, flush every downspout "
-        "until it runs clean, and haul the debris away. Ask about gutter guards while we are up "
-        "there and retire the ladder for good. Free quotes, clog free guarantee."),
+  post=("The winter storms have found every gutter that was already full. We clear the trough, "
+        "flush every downspout until it runs clean, and haul the debris away. Ask about gutter "
+        "guards while we are up there and retire the ladder for good. Free quotes, clog free "
+        "guarantee."),
   heads=["Gutters Cleaned & Flushed", "Never Scoop Again", "Book Before The Storms"],
   descs=["Gutter cleaning with a full downspout flush. Debris hauled away. Free quote.",
          "Guards installed with a clog free guarantee. Licensed and insured, since 2006."],
-  utm="utm_source=google&utm_medium=cpc&utm_campaign=sp_gmb_nov26&utm_content=gutters"),
- dict(theme="GUEST-READY OUTSIDE", post_btn="Book",
+  utm="utm_source=google&utm_medium=cpc&utm_campaign=sp_gmb_jan27&utm_content=gutters"),
+ dict(theme="GUEST-READY SPRING", post_btn="Book",
   post=("The guests are coming and the outside of the house gets one chance at a first "
         "impression. House wash, windows, entry walkways: one visit, whole exterior. We schedule "
         "around your cooking, not the other way around. Message us for a free quote."),
   heads=["Get Guest-Ready Outside", "One Visit, Whole Exterior", "Windows, Wash & Walkways"],
   descs=["Guest ready outside before the guests arrive. One visit, whole exterior.",
-         "House wash, windows and entry walkways before the holidays. Free quote."],
-  utm="utm_source=google&utm_medium=cpc&utm_campaign=sp_gmb_nov26&utm_content=guestready"),
+         "House wash, windows and entry walkways before the spring visitors. Free quote."],
+  utm="utm_source=google&utm_medium=cpc&utm_campaign=sp_gmb_jan27&utm_content=guestready"),
  dict(theme="TOP-RATED LOCAL CREW", post_btn="Learn more",
   post=("Maria watched our crew work through a full window job and wrote about it: a thorough, "
         "excellent job, start to finish. That is the standard on every home we visit, big or "
@@ -77,7 +79,7 @@ GMB = [
   heads=["A Crew Neighbors Recommend", "Streak-Free Window Cleaning", "Trusted Since 2006"],
   descs=["Real reviews from real Greenville neighbors. Free quotes within 24 hours.",
          "Windows, washing and gutters by the crew your neighbors keep rebooking."],
-  utm="utm_source=google&utm_medium=cpc&utm_campaign=sp_gmb_nov26&utm_content=reviews"),
+  utm="utm_source=google&utm_medium=cpc&utm_campaign=sp_gmb_jan27&utm_content=reviews"),
 ]
 
 # ------------------------------------------------------------------ VERIFY
@@ -169,7 +171,7 @@ p2 = lc.add_paragraph(); r2 = p2.add_run("Ready to Run"); r2.bold=True; r2.font.
 p2.paragraph_format.space_after = Pt(2)
 rp = rc.paragraphs[0]; rp.alignment = WD_ALIGN_PARAGRAPH.RIGHT
 rp.add_run().add_picture(LOGO, height=Inches(0.95))
-para("4 Local Services Ads  ·  4 Business Profile Ads  ·  November 2026", 12.5, True, LIME, before=6, after=12)
+para("4 Local Services Ads  ·  4 Business Profile Ads  ·  January 2027, matched to the Jan 11 - Mar 17 calendar", 12.5, True, LIME, before=6, after=12)
 para("How the two formats differ", 14, True, TEAL, after=4)
 para("Local Services Ads sit above everything with the Google Guaranteed badge, and you pay per "
      "lead, not per click. Google builds the ad from the inputs on the next four pages: the "
@@ -238,5 +240,5 @@ for i, g in enumerate(GMB):
     doc.add_paragraph().paragraph_format.space_after = Pt(3)
     panel("TRACKING TAG", "Attach to every final URL:  " + g['utm'], "F1F7E4", LIME)
 
-doc.save('/home/user/SP_Google_Ads_LSAGMB_Nov2026.docx')
+doc.save('/home/user/SP_Google_Ads_LSAGMB_Jan2027.docx')
 print('saved ads doc')

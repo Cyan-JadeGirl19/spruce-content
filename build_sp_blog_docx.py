@@ -1,4 +1,4 @@
-"""SP_Blog_Posts_Nov2026.docx — branded layout: cover page, then one page per
+"""SP_Blog_Posts_Jan2027.docx — branded layout: cover page, then one page per
 post with logo header, teal/cyan/lime brand styling and publish-notes box."""
 import re, sys
 from docx import Document
@@ -14,7 +14,7 @@ BODY = RGBColor(0x2E,0x38,0x3A); WHITE = RGBColor(0xFF,0xFF,0xFF)
 LOGO = '/home/user/spruce/assets/brand/sp_logo_color.png'
 CONTACT = "Spruce Pro  ·  (864) 483-4300  ·  sprucepro.com  ·  @spruce_pro"
 
-raw = open('/home/user/spruce/sp_blog_posts_nov2026.txt').read()
+raw = open('/home/user/spruce/sp_blog_posts_jan2027.txt').read()
 parts = re.split(r'(?m)^POST \d+\s*$', raw)[1:]
 posts = []
 for b in parts:
@@ -25,10 +25,10 @@ for b in parts:
         body  = b.split('BODY:\n')[1].strip()))
 CATS = ["GUTTER CLEANING", "GUTTER GUARDS", "WINDOW CARE", "ROOF CARE"]
 LINKS = [
- ("PUBLISH NOTES", "Week of Nov 10, before the wet season. Link to the Gutter Cleaning service page and the SP_21 Did You Know post (500 gallon fact)."),
- ("PUBLISH NOTES", "Week of Nov 17. Link to the Gutter Guards service page and the SP_26 Did You Know post (surface tension)."),
- ("PUBLISH NOTES", "Week of Nov 24, or hold for the first sprinkler season in March. Link to the Window Cleaning page and the SP_23 Did You Know post (sprinkler etching)."),
- ("PUBLISH NOTES", "Any time; evergreen topic. Link to the Roof Cleaning / SoftWash page and the SP_22 Did You Know post (algae)."),
+ ("PUBLISH NOTES", "Week of Jan 11, before the late winter storms. Link to the Gutter Cleaning service page and the SP_21 Did You Know post (Jan 13)."),
+ ("PUBLISH NOTES", "Week of Jan 25. Link to the Gutter Guards service page and the SP_26 Did You Know post (Jan 27)."),
+ ("PUBLISH NOTES", "Week of Feb 22, ahead of the first sprinkler season. Link to the Window Cleaning page and the SP_23 Did You Know post (Feb 24)."),
+ ("PUBLISH NOTES", "Week of Jan 18; evergreen topic. Link to the Roof Cleaning / SoftWash page and the SP_22 Did You Know post (Jan 20)."),
 ]
 
 doc = Document()
@@ -112,7 +112,7 @@ rcell.text=""
 rp = rcell.paragraphs[0]; rp.alignment = WD_ALIGN_PARAGRAPH.RIGHT
 rp.add_run().add_picture(LOGO, height=Inches(0.95))
 para("Gutters · Gutter Guards · Hard Water Spots · Roof Algae", 12.5, True, LIME, before=6, after=10)
-para("NOVEMBER 2026  ·  READY TO PUBLISH", 9.5, True, GRAY, after=12)
+para("JANUARY 2027 PUBLISH SET  ·  READY TO PUBLISH", 9.5, True, GRAY, after=12)
 
 para("Why these four", 14, True, TEAL, after=4)
 para("The blog already covers drones, house washing and windows well. These four posts fill the "
@@ -194,5 +194,5 @@ for i, post in enumerate(posts):
     nr2 = nc.paragraphs[0].add_run(LINKS[i][1])
     nr2.font.size=Pt(8.5); nr2.font.color.rgb=BODY
 
-doc.save('/home/user/SP_Blog_Posts_Nov2026.docx')
+doc.save('/home/user/SP_Blog_Posts_Jan2027.docx')
 print('saved branded blog doc')
